@@ -1,13 +1,13 @@
 {
   "game": "enshrouded",
-  "ts": 1796151628,
-  "iso": "2026-12-01T19:00:28Z",
-  "status": "violation",
+  "ts": 1796151945,
+  "iso": "2026-12-01T19:05:45Z",
+  "status": "ok",
   "server_running": true,
   "server_health": "healthy",
   "server_started": "2026-11-14T13:52:28.212255483Z",
   "runtime_config_sha256": "8fc319e8a1fdf7548c378a7878d8f20d855ab8828d482e11265d74c93e8eee1a",
-  "approved_config_sha256": "02122d31351f4039b979849c0258b491bb16a2850bff3068dda42c52ada9687a",
+  "approved_config_sha256": "8fc319e8a1fdf7548c378a7878d8f20d855ab8828d482e11265d74c93e8eee1a",
   "image": "sha256:160d469d7a2dbed3a8dac2b1904df387302bfa0f524a26344582e1b76ca46fe4",
-  "git_commit": "c44af39b3"
+  "git_commit": "5eb625d92"
 }
