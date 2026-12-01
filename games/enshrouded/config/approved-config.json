@@ -19,7 +19,6 @@
     "experienceExplorationQuestsFactor": 1,
     "experienceMiningFactor": 1,
     "factoryProductionSpeedFactor": 1,
-    "fishingDifficulty": "Normal",
     "flameLevelFogRemoval": 11,
     "foodBuffDurationFactor": 1,
     "fromHungerToStarving": 600000000000,

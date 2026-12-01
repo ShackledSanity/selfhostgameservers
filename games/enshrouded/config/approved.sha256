@@ -14,4 +14,4 @@
 # setting to the file, which also changes the hash and raises a drift alert
 # until it has been looked at and approved.
 # The first non-comment line below is read as the hash:
-02122d31351f4039b979849c0258b491bb16a2850bff3068dda42c52ada9687a
+8fc319e8a1fdf7548c378a7878d8f20d855ab8828d482e11265d74c93e8eee1a
