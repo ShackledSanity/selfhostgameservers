@@ -1,10 +1,10 @@
 {
   "game": "enshrouded",
-  "ts": 1798483153,
-  "iso": "2026-12-28T18:39:13Z",
+  "ts": 1798483505,
+  "iso": "2026-12-28T18:45:05Z",
   "status": "ok",
   "server_running": true,
-  "server_health": "starting",
+  "server_health": "healthy",
   "server_started": "2026-12-28T18:37:57.282532837Z",
   "runtime_config_sha256": "8fc319e8a1fdf7548c378a7878d8f20d855ab8828d482e11265d74c93e8eee1a",
   "approved_config_sha256": "8fc319e8a1fdf7548c378a7878d8f20d855ab8828d482e11265d74c93e8eee1a",
